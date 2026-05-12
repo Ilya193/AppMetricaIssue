@@ -14,6 +14,7 @@ android.buildTypes {
         // Make sure it's declared in the right place in the file
         appmetrica {
             postApiKey.set("release-key")
+            // плагин не сработает, так как применится значение из debug
             enable.set(true)
         }
     }
